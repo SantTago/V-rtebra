@@ -661,6 +661,12 @@ ul  { list-style: none; }
   columns: 3;
   column-gap: 16px;
 }
+
+.hero-photo-img,.sobre-img-placeholder img {
+                    height: 464px;
+                }
+
+                
 .galeria-item {
   break-inside: avoid;
   margin-bottom: 16px;
